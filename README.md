@@ -8,7 +8,7 @@ updated app.jsx
 - Added routes for /login and /signup
 
 ud'd firebase logic
-- Inside SignupPage.jsx and LoginPage.jsx, you added:
+- Inside SignupPage.jsx and LoginPage.jsx :
   - createUserWithEmailAndPassword
   - updateProfile
   - Firestore setDoc for user profiles
